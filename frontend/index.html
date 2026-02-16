@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Python Quiz</h1>
+      <p class="subtitle">Beginner-level single-choice questions</p>
+    </header>
+
+    <main class="main">
+      <div id="welcome" class="screen">
+        <p>Click the button below to start the quiz.</p>
+        <button type="button" id="start-btn" class="btn btn-primary">Start Quiz</button>
+      </div>
+
+      <div id="loading" class="screen hidden">
+        <p>Loading questions…</p>
+      </div>
+
+      <div id="error" class="screen hidden">
+        <p class="error-message" id="error-message"></p>
+        <p>Make sure the API is running at <code id="api-url"></code>.</p>
+        <button type="button" id="retry-btn" class="btn">Try Again</button>
+      </div>
+
+      <div id="quiz" class="screen hidden">
+        <p class="progress" id="progress"></p>
+        <h2 class="question-text" id="question-text"></h2>
+        <ul class="options" id="options" role="listbox"></ul>
+        <div id="feedback" class="feedback hidden">
+          <p id="feedback-text"></p>
+          <button type="button" id="next-btn" class="btn btn-primary">Next</button>
+        </div>
+      </div>
+
+      <div id="results" class="screen hidden">
+        <h2>Results</h2>
+        <p class="score" id="score-text"></p>
+        <button type="button" id="restart-btn" class="btn btn-primary">Play Again</button>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Python Quiz Chatbot — REST frontend</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

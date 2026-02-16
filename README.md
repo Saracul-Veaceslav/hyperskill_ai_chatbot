@@ -97,6 +97,15 @@ uvicorn api:app --reload
 
 By default the API is at **http://127.0.0.1:8000**. Interactive docs: **http://127.0.0.1:8000/docs**.
 
+### HTML / JS frontend
+
+A plain frontend (HTML, CSS, and JavaScript only, no UI libraries) lives in the **`/frontend`** folder. To use it:
+
+1. Start the API server (see above).
+2. Open **`frontend/index.html`** in your browser (double-click or drag into the browser), or serve the `frontend` folder with any static file server.
+
+The frontend calls the API at `http://127.0.0.1:8000` to load questions and submit answers. CORS is enabled on the API so the frontend can call it from another origin.
+
 ### Endpoints for frontend
 
 | Method | Path | Description |
